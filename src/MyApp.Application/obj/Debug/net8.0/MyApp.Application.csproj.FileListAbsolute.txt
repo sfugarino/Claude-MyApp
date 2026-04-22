@@ -1,0 +1,5 @@
+/home/sam/dev/claude/src/MyApp.Application/obj/Debug/net8.0/MyApp.Application.csproj.AssemblyReference.cache
+/home/sam/dev/claude/src/MyApp.Application/obj/Debug/net8.0/MyApp.Application.GeneratedMSBuildEditorConfig.editorconfig
+/home/sam/dev/claude/src/MyApp.Application/obj/Debug/net8.0/MyApp.Application.AssemblyInfoInputs.cache
+/home/sam/dev/claude/src/MyApp.Application/obj/Debug/net8.0/MyApp.Application.AssemblyInfo.cs
+/home/sam/dev/claude/src/MyApp.Application/obj/Debug/net8.0/MyApp.Application.csproj.CoreCompileInputs.cache

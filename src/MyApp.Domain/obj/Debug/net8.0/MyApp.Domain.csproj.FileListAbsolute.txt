@@ -1,0 +1,12 @@
+/home/sam/dev/claude/src/MyApp.Domain/bin/Debug/net8.0/MyApp.Domain.deps.json
+/home/sam/dev/claude/src/MyApp.Domain/bin/Debug/net8.0/MyApp.Domain.dll
+/home/sam/dev/claude/src/MyApp.Domain/bin/Debug/net8.0/MyApp.Domain.pdb
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/MyApp.Domain.csproj.AssemblyReference.cache
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/MyApp.Domain.GeneratedMSBuildEditorConfig.editorconfig
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/MyApp.Domain.AssemblyInfoInputs.cache
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/MyApp.Domain.AssemblyInfo.cs
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/MyApp.Domain.csproj.CoreCompileInputs.cache
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/MyApp.Domain.dll
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/refint/MyApp.Domain.dll
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/MyApp.Domain.pdb
+/home/sam/dev/claude/src/MyApp.Domain/obj/Debug/net8.0/ref/MyApp.Domain.dll
